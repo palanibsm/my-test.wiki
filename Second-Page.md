@@ -1,3 +1,3 @@
 My Second Page
 
-Take me to [Home | home]
+Take me to [[Home | home]]
